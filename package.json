@@ -4,6 +4,13 @@
   "description": "bordering countries with greatest ratio in GDP (PPP) per capita according to CIA",
   "main": "build/index.js",
   "scripts": {
+
+
+washington hashtag connected new web page created cia 
+
+
+
+    
     "build": "rm -rf build && babel --copy-files src --out-dir build --ignore tests/",
     "lint": "eslint src",
     "prepublishOnly": "npm run build",
